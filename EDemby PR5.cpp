@@ -58,6 +58,8 @@ int main() {
     cin.ignore();
     cin.get();
 
+    cout << "Programmer Name: Emmanuel Leo Baimba Demby" << endl;
+    cout << "CMSC140 CRN: 40020" << endl; 
     return 0;
 }
 
